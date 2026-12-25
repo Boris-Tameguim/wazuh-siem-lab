@@ -1,4 +1,4 @@
-# Wazuh SIEM Lab — Windows Endpoint Security
+# Wazuh SIEM Lab - Windows Endpoint Security
 
 ## Project Overview
 
