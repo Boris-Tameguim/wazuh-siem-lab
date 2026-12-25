@@ -159,7 +159,7 @@ The finding was classified as legitimate administrative activity based on the kn
 
 ## Project Status
 
-**Completed — December 2026**
+**Completed - December 2026**
 
 The planned hands-on exercises were completed and documented. Remaining endpoint vulnerabilities and failed configuration checks are outside the targeted remediation scope of this lab.
 
